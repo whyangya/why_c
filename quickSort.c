@@ -28,5 +28,6 @@ int main(int argc,char**argv){
     for(int i=0;i<len;i++){
         printf("%d ",data[i]);
     }
+    printf("\n");
     return 0;
 }
