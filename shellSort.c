@@ -27,4 +27,5 @@ int main(int argc,char**argv){
         printf("%d ",data[i]);
     }
     return 0;
+
 }
